@@ -7,7 +7,7 @@ If you're looking to build apps on that run on Baby Harvesters, you might find t
 * [[Writing Apps that run on Harvesters]]
 * [[Gateway API]]
 
-If you're interested in the Making your own Baby Harvesters, check out:
+If you're interested in making your own Baby Harvesters, check out:
 * [[Build-your-own: Hardware]]
 * [[Build-your-own: Software]]
 
