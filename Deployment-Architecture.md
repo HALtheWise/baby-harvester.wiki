@@ -15,6 +15,7 @@ Code for deploying to the PiTFT screen came from https://github.com/resin-io-pro
 Note: The base_image folder in the above linked repo is only useful for 1) examining what went into the base image, or 2) building your own image. It is *not* a necessary part of getting WPE to work via resin because the Dockerfile pulls from a Docker repo which holds the original base image.
 We ran into issues trying to use this repo with a raspberry pi zero w. The resin-wpe repo is based on developing with a raspi3, which could be part of the problem, although the same Docker repo used for the base image also has another base image tagged as raspi-zero. When we switched over to using Python for our demo, we discovered that we were using some of the wrong GPIO pins to connect to the screen, and that ignoring the screen's touch capability made things easier. It is possible that had we had the same realization while developing a zero w, the screen would have worked. It is also possible that using that knowledge to test on a raspi3 would work. However nothing is certain without testing.
 
-
 # Pivoting to Python
 There has not been as much development for Rust as would have been useful for this project. Libraries were often unhelpful or non-existent, and there was ultimately not enough support for the functionality necessary here. There also were issues with deploying to resin, and these two things combined led us to pivot to getting something working in Python, rather than continuing to use Rust and resin. Our updated deployment diagram is shown below.
+
+![Imgur](https://imgur.com/a/lhQ1m)
