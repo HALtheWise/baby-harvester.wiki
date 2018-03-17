@@ -18,4 +18,4 @@ We ran into issues trying to use this repo with a raspberry pi zero w. The resin
 # Pivoting to Python
 There has not been as much development for Rust as would have been useful for this project. Libraries were often unhelpful or non-existent, and there was ultimately not enough support for the functionality necessary here. There also were issues with deploying to resin, and these two things combined led us to pivot to getting something working in Python, rather than continuing to use Rust and resin. Our updated deployment diagram is shown below.
 
-![](https://imgur.com/a/lhQ1m)
+![Imgur](https://i.imgur.com/fXpalGX.png)
