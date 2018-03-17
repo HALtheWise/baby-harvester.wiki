@@ -1,7 +1,7 @@
 # Resin deploy setup
 The original deployment plan for this project utilized resin.io to deploy to raspberry pis. Resin makes it easy to deploy the same code to multiple devices at once. The deployment diagram for this is below.
 
-
+![](https://imgur.com/a/71B9i)
 
 Ultimately, the Baby Harvester was demoed using a different architecture, but should you choose to use this one deployment instructions are below.
 Resin.io has useful documentation for getting started with their system. Go to https://docs.resin.io/learn/getting-started/raspberrypi3/nodejs/ to review their documentation and set up your own device(s).
