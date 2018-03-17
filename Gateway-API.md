@@ -17,7 +17,7 @@ The following endpoints are currently supported:
 
 Displays the given website onscreen, including data URLs. 
 
-Ex.
+Ex:
 ```json
 {
    "message": "http://website-to-display.com"
@@ -29,7 +29,7 @@ Ex.
 
 Prints out the given text.
 
-Ex.
+Ex:
 ```json
 {
    "message": "Beep boop, I'm a robot"
