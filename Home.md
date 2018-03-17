@@ -11,5 +11,8 @@ If you're interested in making your own Baby Harvesters, check out:
 * [[Build-your-own: Hardware]]
 * [[Build-your-own: Software]]
 
+If you want to develop the Baby Harvester code on your own computer:
+* [[Developing Locally]]
+
 You may also want to look at how to build your own Gateway:
 * [[Local Gateway Development]]
