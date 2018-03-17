@@ -23,7 +23,7 @@ CAD for the Baby Harvester can be found in [here](https://cad.onshape.com/docume
 For a total cost of >$150 per individual harvester.
 
 ## Carapace
-The frame is laser cut from ⅛” MDF. The cut sheet is available [here](https://cad.onshape.com/documents/4cfcb294e8214cc977f0f2b7/v/54e7f524d59e9c9454816bf7/e/bfe12fc46a49e1a55255f7a8) We recommend laser engraving the name of the harvester somewhere on the backplane. 
+The frame is laser cut from ⅛” MDF. The cut sheet is available [here](https://cad.onshape.com/documents/4cfcb294e8214cc977f0f2b7/v/54e7f524d59e9c9454816bf7/e/bfe12fc46a49e1a55255f7a8). We recommend laser engraving the name of the harvester somewhere on the backplane. 
 
 # Electrical
 
