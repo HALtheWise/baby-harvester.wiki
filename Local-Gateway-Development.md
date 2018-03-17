@@ -1,6 +1,6 @@
 You can develop and test the Baby Harvester Gateway locally as well!
 
-Start out by cloning the gateway repository, then follow these instructions.
+Start out by cloning the [gateway repository](https://github.com/jaredbriskman/BabyHarvesterGateway), then follow these instructions.
 
 ## Setup
 #### Python
