@@ -34,6 +34,10 @@ The Baby Harvester is powered off a 5V 4A DC supply. Internally, this needs to c
 A miniUSB cable provides serial connection from the printer to the raspberry pi.
 
 ## Screen
-To connect the screen, connect pins <pins go here>.
+To connect the screen, connect pins 2, 12, 17, 19, and 21 - 28. [pinout.xyz](https://pinout.xyz/) is a useful reference for pin locations.
 
 **Note:** This setup currently leaves touchscreen functionality disconnected.
+
+## Button
+Connect the button to pins 3 and 9.
+
