@@ -1,5 +1,7 @@
 You can develop and test the Baby Harvester Gateway locally as well!
 
+Start out by cloning the gateway repository, then follow these instructions.
+
 ## Setup
 #### Python
 Use `pipenv` for dependency resolution. Installation instructions [here](http://docs.python-guide.org/en/latest/dev/virtualenvs/#installing-pipenv).
